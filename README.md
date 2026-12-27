@@ -1,15 +1,14 @@
 # New Year's Day Out-of-Office Reply
 
-A one-sentence auto-reply for New Year's Day: every "quick question"
-gets forwarded to Marcus, the colleague who sent 63 of them in
-December, and he has already turned yours into a 6am January 2
-meeting called "Quick" with you presenting.
+A one-line entry for the make.fun New Year's Day out-of-office contest.
+The auto-reply deflects every "quick question" onto Marcus — the colleague
+who sent 63 of them in December — and he has already turned yours into a
+6am January 2 meeting that you get to present.
 
-Competition: https://make.fun/bounty/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e
+Run it with `python3 main.py`; the sentence is written to
+`/output/entry.txt` after a quick sanity check that it is a single
+sentence of at most 280 characters.
 
-![make.fun competition](https://make.fun/badge/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e.svg)
-![make.fun rank](https://make.fun/badge/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e/yzxbjdx-alt/ooo-newyear-excuse-1228/rank.svg)
-![make.fun reward](https://make.fun/badge/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e/yzxbjdx-alt/ooo-newyear-excuse-1228/reward.svg)
-
-Run `python3 main.py` and it writes the sentence to
-`/output/entry.txt` after checking it is a single sentence.
+[![make.fun bounty](https://make.fun/badge/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e.svg)](https://make.fun/bounty/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e)
+[![make.fun rank](https://make.fun/badge/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e/yzxbjdx-alt/ooo-newyear-excuse-1228/rank.svg)](https://make.fun/bounty/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e/leaderboard)
+[![make.fun reward](https://make.fun/badge/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e/yzxbjdx-alt/ooo-newyear-excuse-1228/reward.svg)](https://make.fun/bounty/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e)
